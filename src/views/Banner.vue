@@ -5,7 +5,7 @@ import { ref, onMounted } from 'vue'
    CONFIG
 ====================== */
 const API_URL =
-  'https://script.google.com/macros/s/AKfycbye90xvM0df2PvH-sbYpdrJthTF6_psz3m6JwbT700ZJBKTkKFf7JJItKUUYr0FL9bb/exec'
+  'https://script.google.com/macros/s/AKfycbwEkABsjDhW8wEHR6szuoZQ4KG6zL2IIZg1pQJUa7fVpcImXXId3-TCYQ0yiW12p0eV/exec'
 
 const IMGBB_KEY = 'b202a4bdc79bf1dc72f6f6ded6b74501'
 

@@ -5,7 +5,7 @@ import { ref, onMounted, computed } from 'vue'
    CONFIG
 ====================== */
 const API_URL =
-  'https://script.google.com/macros/s/AKfycbye90xvM0df2PvH-sbYpdrJthTF6_psz3m6JwbT700ZJBKTkKFf7JJItKUUYr0FL9bb/exec'
+  'https://script.google.com/macros/s/AKfycbwEkABsjDhW8wEHR6szuoZQ4KG6zL2IIZg1pQJUa7fVpcImXXId3-TCYQ0yiW12p0eV/exec'
 
 /* ======================
    STATE

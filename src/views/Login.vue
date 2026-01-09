@@ -71,7 +71,7 @@ const loading = ref(false)
 const error = ref('')
 
 const SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbye90xvM0df2PvH-sbYpdrJthTF6_psz3m6JwbT700ZJBKTkKFf7JJItKUUYr0FL9bb/exec'
+  'https://script.google.com/macros/s/AKfycbwEkABsjDhW8wEHR6szuoZQ4KG6zL2IIZg1pQJUa7fVpcImXXId3-TCYQ0yiW12p0eV/exec'
 
 const handleLogin = async () => {
   loading.value = true
